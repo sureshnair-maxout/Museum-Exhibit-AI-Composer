@@ -1,0 +1,24 @@
+{
+  "dimensions_m": {
+    "width": 12,
+    "depth": 6,
+    "height": 3.5
+  },
+  "openings": {
+    "door": {
+      "position": "centered on north wall",
+      "width_m": 1.5
+    },
+    "windows": [
+      {
+        "position": "east wall, upper",
+        "width_m": 1.2
+      },
+      {
+        "position": "east wall, lower",
+        "width_m": 1.2
+      }
+    ]
+  },
+  "notes": "Simple heritage hall rectangle for demo; neutral walls; tiled floor."
+}
